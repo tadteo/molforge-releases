@@ -27,7 +27,7 @@ Instead of a downloaded installer, you can run one command. It needs no admin ri
 | Windows (PowerShell) | `irm https://molforge.xyz/install.ps1 \| iex` |
 
 The command downloads the newest release from this repository, checks it against the release's
-`SHA256SUMS`, installs it for your user and runs a short self-check.
+`SHA256SUMS`, installs it without admin rights and runs a short self-check.
 
 ## Feedback
 
