@@ -1,6 +1,6 @@
 name: Idea or request
 description: A feature you need, or something that should work differently.
-labels: ["idea", "beta"]
+labels: ["enhancement", "beta"]
 body:
   - type: textarea
     id: idea

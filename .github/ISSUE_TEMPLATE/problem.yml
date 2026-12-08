@@ -44,7 +44,7 @@ body:
       label: Self-check output (optional)
       description: |
         Helps a lot when the app does not start. Run it in a terminal and paste the output:
-        macOS: `/Applications/MolForge.app/Contents/MacOS/molforge --check`
-        Windows (PowerShell): `& "$env:LOCALAPPDATA\MolForge\molforge.exe" --check`
-        Linux: `molforge --check`
+        macOS: `/Applications/MolForge.app/Contents/MacOS/molforge --check` (or `~/Applications/...` if it is there)
+        Windows (PowerShell): `& "$env:LOCALAPPDATA\MolForge\molforge.exe" --check | Out-String`
+        Linux: `molforge --check` (one-command install) or `./MolForge_<version>_x86_64.AppImage --check`
       render: text
