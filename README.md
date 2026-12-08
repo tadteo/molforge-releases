@@ -2,19 +2,7 @@
 
 Desktop installers for [MolForge](https://molforge.xyz), the agent-first molecular graphics app.
 
-## Install with one command
-
-No admin rights, no security warnings to click through. Run the same command again to update.
-
-| Your computer | Run this |
-|---|---|
-| macOS or Linux (Terminal) | `curl -fsSL https://molforge.xyz/install.sh \| sh` |
-| Windows (PowerShell) | `irm https://molforge.xyz/install.ps1 \| iex` |
-
-The command downloads the newest release from this repository, checks it against the release's
-`SHA256SUMS`, installs it for your user and runs a short self-check.
-
-## Or download an installer
+## Download an installer
 
 **Get the latest release from the [Releases page](../../releases).**
 
@@ -28,6 +16,18 @@ The command downloads the newest release from this repository, checks it against
 The installers are not signed yet, so a downloaded installer shows a security warning the first time.
 Install steps, known limitations and how to send feedback:
 https://docs.molforge.xyz/latest/getting-started/testers/
+
+## Or install with one command (while the installers are unsigned)
+
+Instead of a downloaded installer, you can run one command. It needs no admin rights and shows no security warnings. Run the same command again to update.
+
+| Your computer | Run this |
+|---|---|
+| macOS or Linux (Terminal) | `curl -fsSL https://molforge.xyz/install.sh \| sh` |
+| Windows (PowerShell) | `irm https://molforge.xyz/install.ps1 \| iex` |
+
+The command downloads the newest release from this repository, checks it against the release's
+`SHA256SUMS`, installs it for your user and runs a short self-check.
 
 ## Feedback
 
