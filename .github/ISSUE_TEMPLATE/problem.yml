@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: MolForge version
-      description: In the app, the version shows in Settings, or run the self-check below.
+      description: The first line of the self-check below shows it, or leave it empty.
       placeholder: "0.3.1"
   - type: dropdown
     id: os
