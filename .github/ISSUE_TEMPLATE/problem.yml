@@ -1,0 +1,50 @@
+name: Report a problem
+description: Something does not work, crashes or looks wrong.
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing MolForge. Short reports are welcome. Please don't attach confidential structures or data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Drag screenshots into this box.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MolForge version
+      description: In the app, the version shows in Settings, or run the self-check below.
+      placeholder: "0.3.1"
+  - type: dropdown
+    id: os
+    attributes:
+      label: Your computer
+      options:
+        - Mac with Apple silicon
+        - Mac with an Intel processor
+        - Windows 10 or 11
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install MolForge?
+      options:
+        - One-command install (install.sh or install.ps1)
+        - Downloaded installer (.dmg, .exe or .AppImage)
+        - Python package (pip)
+  - type: textarea
+    id: check
+    attributes:
+      label: Self-check output (optional)
+      description: |
+        Helps a lot when the app does not start. Run it in a terminal and paste the output:
+        macOS: `/Applications/MolForge.app/Contents/MacOS/molforge --check`
+        Windows (PowerShell): `& "$env:LOCALAPPDATA\MolForge\molforge.exe" --check`
+        Linux: `molforge --check`
+      render: text

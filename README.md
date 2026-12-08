@@ -2,7 +2,21 @@
 
 Desktop installers for [MolForge](https://molforge.xyz), the agent-first molecular graphics app.
 
-**Get the latest beta from the [Releases page](../../releases).**
+## Install with one command
+
+No admin rights, no security warnings to click through. Run the same command again to update.
+
+| Your computer | Run this |
+|---|---|
+| macOS or Linux (Terminal) | `curl -fsSL https://molforge.xyz/install.sh \| sh` |
+| Windows (PowerShell) | `irm https://molforge.xyz/install.ps1 \| iex` |
+
+The command downloads the newest release from this repository, checks it against the release's
+`SHA256SUMS`, installs it for your user and runs a short self-check.
+
+## Or download an installer
+
+**Get the latest release from the [Releases page](../../releases).**
 
 | Your computer | File |
 |---|---|
@@ -11,7 +25,12 @@ Desktop installers for [MolForge](https://molforge.xyz), the agent-first molecul
 | Windows 10 or 11 (64-bit) | `MolForge_<version>_x64-setup.exe` |
 | Linux x86_64 (Ubuntu 22.04 or newer) | `MolForge_<version>_x86_64.AppImage` |
 
-The beta installers are not signed yet. Install steps, known limitations and how to report problems:
-https://docs.molforge.xyz/next/getting-started/testers/
+The installers are not signed yet, so a downloaded installer shows a security warning the first time.
+Install steps, known limitations and how to send feedback:
+https://docs.molforge.xyz/latest/getting-started/testers/
+
+## Feedback
+
+In the app: **Help > Send Feedback**. To attach a screenshot or a file, [open an issue](../../issues/new/choose).
 
 This repository holds release builds only.
