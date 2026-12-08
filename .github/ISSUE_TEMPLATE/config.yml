@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Tester guide
+    url: https://docs.molforge.xyz/latest/getting-started/testers/
+    about: How to install, what is known not to work yet, and how to send feedback from the app (Help > Send Feedback).
